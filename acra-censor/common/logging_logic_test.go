@@ -12,7 +12,7 @@ import (
 	"time"
 )
 
-const testSerializationTime = 100 * time.Millisecond
+const testSerializationTime = 200 * time.Millisecond
 
 // sleepTime provide extra time to serialize in background goroutine before check
 // default value that will be changed for tests in init function
